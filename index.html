@@ -2,14 +2,14 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SHANE 50｜夏恩英語 50 週年</title><meta name="description" content="從1977到2027，與夏恩熊一起探索50週年慶典。"><link rel="stylesheet" href="style.css">
+<title>SHANE 50｜夏恩英語 50 週年</title><meta name="description" content="從1977到2027，與夏恩熊一起探索50週年慶典。"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editorial.css">
 </head>
 <body>
 <div class="intro" id="intro" role="dialog" aria-label="50週年開場動畫" aria-modal="true">
  <button class="skip" id="skip">略過開場 ✕</button>
  <div class="intro-stage stage-one active">
   <div class="intro-copy"><div class="official-logo-panel"><img src="assets/logo50.png" alt="SHANE ENGLISH SCHOOL 50th anniversary"></div><div class="eyebrow">SHANE ENGLISH SCHOOL · SINCE 1977</div><h1>點亮五十年的故事</h1><p class="english">Light the next chapter.</p><p>一個小小的火光，點亮無數孩子的未來。</p><button class="goldbtn" id="light">✦ 點亮週年蠟燭</button><small>2027 · 50th Anniversary</small></div>
-  <div class="candle-img"><img src="assets/candle.webp" alt="夏恩50週年蛋糕蠟燭"><div class="glow"></div></div>
+  <div class="candle-img"><div class="candle-picture"><img src="assets/candle.webp" alt="夏恩50週年蛋糕蠟燭"><div class="candle-shade" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div></div></div>
  </div>
  <div class="intro-stage stage-history"><div class="history-frame"><div class="eyebrow">FIFTY YEARS OF SHANE</div><div class="year" id="year">1977</div><div class="goldline"></div><h2>從第一個英語夢想，到下一個世代。</h2><p>From Our Legacy to Their Future.</p></div></div>
  <div class="intro-stage stage-bears"><div class="intro-copy"><div class="eyebrow">WELCOME TO OUR CELEBRATION</div><h2>四位好朋友，<br>一場特別的慶典。</h2><p>跟著夏恩熊，一起走進 50 週年的故事！</p><button class="goldbtn" id="enter">進入慶典小鎮</button></div><img src="assets/bears.webp" alt="四隻夏恩熊一起慶祝50週年"></div>
@@ -37,46 +37,68 @@
  <div class="mobile-map-nav"><a href="#charity">50週年紀念熊義賣小屋</a><a href="#scratch">幸運好禮刮刮樂</a><a href="#step">STEP 1 小一英語學院</a><a href="#ar">AR 體驗館</a><a href="#photo">夏恩生日照相館</a><a href="#spelling">拼字馬拉松</a></div>
 </section>
 <section class="legacy"><div><div class="eyebrow">OUR LEGACY · 1977–2027</div><h2>每一個世代，<br>都從一份好奇開始。</h2><p>五十年的旅程，來自孩子一次次勇敢開口、探索世界的時刻。今天，讓我們與四位夏恩熊好朋友一起，把這份心意帶向未來。</p></div><div class="legacy-visual"><span>1977</span><i></i><span>2027</span><small>50 YEARS TOGETHER</small></div></section>
-<section class="activity expanded charity" id="charity">
- <div class="section-title activity-title"><div class="eyebrow">LOVE BEGINS WITH A BEAR</div><h2>夏恩熊公益義賣</h2><p>親子傳愛、有 Bear 而來</p></div>
- <div class="charity-story">
-  <div class="charity-main-visual">
-   <button class="charity-poster" type="button" data-image="assets/charity-campaign.webp" data-alt="親子傳愛、有Bear而來：夏恩英語50週年夏恩熊公益義賣計畫"><img src="assets/charity-campaign.webp" loading="lazy" alt="親子傳愛、有Bear而來：夏恩英語50週年夏恩熊公益義賣計畫正式主視覺"></button>
+<section class="ed-chapter" id="charity" aria-labelledby="charity-title">
+ <div class="ed-chapter-heading"><p class="ed-en">Love Begins with a Bear.</p><h2 id="charity-title" class="ed-chapter-title">夏恩熊公益義賣</h2><p class="ed-subtitle">親子傳愛、有 Bear 而來</p><i class="ed-gold-line"></i></div>
+ <figure class="ed-hero ed-charity-hero"><img src="assets/charity-hero.webp" alt="夏恩公益熊與紅色愛心，在暖色自然光中傳遞關懷" loading="lazy"></figure>
+ <div class="ed-article">
+  <div class="ed-intro"><h2>把一份溫暖，帶到更多人的身邊。</h2><p>夏恩英語 50 週年，邀請爸爸媽媽與孩子一同參與公益熊義賣，讓一隻可愛的小熊，成為傳遞關懷與愛的開始。</p></div>
+  <div class="ed-product">
+   <figure class="ed-product-photo"><img src="assets/charity-bear.webp" alt="身穿藍色夏恩 T 恤的公益熊，附禮袋與專屬身分卡" loading="lazy"></figure>
+   <div class="ed-product-details"><p class="ed-en ed-small">50th Anniversary Bear</p><h3>50週年限定紀念熊</h3><p>每隻附專屬身分卡</p><p class="ed-price"><span>NT$</span>500 <small>/ 隻</small></p><a class="ed-button" href="https://forms.gle/fnM5pfGQuLBXVzi79" target="_blank" rel="noopener noreferrer">立即預購公益熊</a></div>
   </div>
-  <div class="activity-copy charity-story-copy">
-   <h3 class="feature-heading">把一份溫暖，<br>帶到更多人的身邊。</h3>
-   <p>夏恩英語 50 週年，邀請爸爸媽媽與孩子一同參與公益熊義賣，讓一隻可愛的小熊，成為傳遞關懷與愛的開始。</p>
-   <div class="charity-gift"><div class="charity-gift-photo"><button type="button" class="charity-product-button" data-image="assets/charity-bear.webp" data-alt="夏恩公益熊，搭配禮袋與專屬紀念小卡"><img src="assets/charity-bear.webp" loading="lazy" alt="夏恩公益熊，身穿藍色夏恩T恤，搭配禮袋與專屬身分卡"></button></div><div class="charity-gift-copy"><h4>50週年紀念熊</h4><p>每隻附專屬身分卡</p><span class="charity-price">NT$500 <small>/ 隻</small></span></div></div>
-   <div class="buttons"><a class="goldbtn" href="https://forms.gle/fnM5pfGQuLBXVzi79" target="_blank" rel="noopener noreferrer">立即預購公益熊</a></div>
-   <div class="charity-story-links"><a class="story-link" href="https://open.firstory.fm/user/cmwwx8998010j01sv0edwfw5t" target="_blank" rel="noopener noreferrer"><strong>夏恩熊愛的故事電台</strong><small>Podcast · 收聽故事</small></a><a class="story-link" href="https://www.youtube.com/watch?v=NYMW8EVetB4&amp;list=PL3f8_Z45WG4Fpq5XoYvZAYvPKOHkzkYzs" target="_blank" rel="noopener noreferrer"><strong>熊熊品格故事</strong><small>YouTube · 觀看故事</small></a></div>
-   <div class="events"><h3>實體活動場次</h3><p>活動場次與義賣資訊將陸續公布。</p></div>
-  </div>
+  <div class="ed-plain-section"><h3>聽見愛的故事</h3><p class="ed-body-muted">和孩子一起聽故事、看故事，讓關懷與品格在日常生活中慢慢發芽。</p>
+  <div class="ed-story-list">
+    <a href="https://open.firstory.fm/user/cmwwx8998010j01sv0edwfw5t" target="_blank" rel="noopener noreferrer"><span class="ed-media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 13h2a2 2 0 0 1 2 2v4H5a2 2 0 0 1-2-2zm18 0h-2a2 2 0 0 0-2 2v4h2a2 2 0 0 0 2-2z"/></svg></span><span><strong>夏恩熊愛的故事電台</strong><small>Podcast</small></span><span class="ed-text-action">收聽故事</span></a>
+    <a href="https://www.youtube.com/watch?v=NYMW8EVetB4&amp;list=PL3f8_Z45WG4Fpq5XoYvZAYvPKOHkzkYzs" target="_blank" rel="noopener noreferrer"><span class="ed-media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.7" y="5.5" width="18.6" height="13" rx="3"/><path d="m10 9 5 3-5 3z"/></svg></span><span><strong>熊熊品格故事</strong><small>YouTube</small></span><span class="ed-text-action">觀看故事</span></a>
+  </div></div>
+  <div class="ed-plain-section ed-events"><h3>實體活動場次</h3><p>活動場次與義賣資訊將陸續公布。</p></div>
+  <div class="ed-secondary-actions"><button class="ed-text-button" type="button" data-image="assets/charity-campaign.webp" data-alt="夏恩熊公益義賣正式主視覺">查看正式活動海報</button><a href="#town">返回慶典小鎮</a></div>
  </div>
 </section>
-<section class="activity expanded scratch" id="scratch">
- <div class="section-title activity-title"><div class="eyebrow">SCRATCH &amp; WIN!</div><h2>50 週年好禮刮刮樂</h2><p>Happy Birthday to Shane!</p></div>
- <div class="feature-pair scratch-feature">
-  <button class="poster-button" type="button" data-image="assets/scratch-poster.webp" data-alt="50 週年好禮刮刮樂正式活動海報"><img src="assets/scratch-poster.webp" loading="lazy" alt="好禮刮刮樂活動海報"><span>點擊放大海報</span></button>
-  <div class="activity-copy scratch-rules"><div class="eyebrow">A LITTLE GOLDEN SURPRISE</div><h3 class="feature-heading">夏恩 50 歲，<br>好禮等你來刮！</h3><p>50 週年限定紀念好禮，為學習旅程增添一份驚喜。</p><dl class="event-facts"><div><dt>活動期間</dt><dd>即日起至 2027 年 9 月 30 日止</dd></div><div><dt>活動辦法</dt><dd>請洽夏恩英語全國分校</dd></div></dl><a class="goldbtn" href="https://shane.com.tw/school" target="_blank" rel="noopener noreferrer">查詢全國分校</a><p class="fine">各獎品數量有限、送完為止。獎品照片供參考示意，以實品為準。主辦單位保留活動內容與相關細節調整之權利。</p></div>
+<section class="ed-chapter ed-scratch" id="scratch" aria-labelledby="scratch-title">
+ <div class="ed-chapter-heading"><p class="ed-en">Scratch &amp; Win!</p><h2 id="scratch-title" class="ed-chapter-title">幸運好禮刮刮樂</h2><p class="ed-subtitle">Happy Birthday to Shane!</p><i class="ed-gold-line"></i></div>
+ <figure class="ed-hero"><img src="assets/scratch-hero.webp" alt="四隻夏恩熊與50週年好禮刮刮卡的慶生情境" loading="lazy"></figure>
+ <div class="ed-article">
+  <div class="ed-intro"><h2>夏恩 50 歲，好禮等你來刮！</h2><p>50 週年限定紀念好禮，為學習旅程增添一份驚喜。和夏恩熊一起慶祝生日，把幸運帶回家。</p></div>
+  <div class="ed-plain-section ed-rules"><h3>活動資訊</h3><dl><div><dt>活動期間</dt><dd>即日起至 2027 年 9 月 30 日止</dd></div><div><dt>活動辦法</dt><dd>請洽夏恩英語全國分校</dd></div></dl><a class="ed-button" href="https://shane.com.tw/school" target="_blank" rel="noopener noreferrer">查詢全國分校</a><p class="ed-fine">各獎品數量有限、送完為止。獎品照片供參考示意，以實品為準。主辦單位保留活動內容與相關細節調整之權利。</p></div>
+  <div class="ed-secondary-actions"><button class="ed-text-button" type="button" data-image="assets/scratch-poster.webp" data-alt="好禮刮刮樂正式活動海報">查看正式活動海報</button><a href="#town">返回慶典小鎮</a></div>
  </div>
- </section>
-<section class="activity step" id="step"><div class="activity-image step-real"><img src="assets/step1.webp" loading="lazy" alt="夏恩英語小一STEP1：外師及學生從英倫故事書展開英語學習旅程"></div><div class="activity-copy"><div class="eyebrow">YOUR FIRST ENGLISH ADVENTURE</div><h2>小一 STEP 1<br>留單抽獎活動</h2><p>從勇敢開口開始，讓孩子踏上充滿自信的英語學習旅程。</p><div class="detail"><strong>Open Day · 100% 外師體驗</strong><span>週年限定抽獎與活動資訊將陸續更新。</span></div><button class="goldbtn placeholder" data-name="STEP 1 預約表單">立即預約體驗</button></div></section>
-<section class="activity expanded ar" id="ar">
- <div class="section-title activity-title"><div class="eyebrow">BRING THE BEARS TO LIFE</div><h2>夏恩熊 AR 體驗</h2><p>讓夏恩熊來到你的世界，和孩子一起打招呼！</p></div>
- <div class="ar-experience">
-  <div class="ar-character"><img src="assets/ar-bear.webp" loading="lazy" alt="夏恩AR小熊，紅色SHANE帽子、深藍上衣與黃色短褲"><div class="ar-character-label">SHANE BEAR · AR</div></div>
-  <div class="ar-start"><span class="mobile-only">僅適用手機</span><h3 class="feature-heading">開啟夏恩小熊 AR</h3><p>用手機掃描 QR Code，或直接以手機開啟體驗網頁。</p><a class="qr-link" href="https://50th.shane.com.tw/" target="_blank" rel="noopener noreferrer" aria-label="開啟夏恩AR體驗網址（僅適用手機）"><img src="assets/ar-qr.webp" loading="lazy" alt="夏恩50週年小熊AR體驗 QR Code"></a><a class="goldbtn" href="https://50th.shane.com.tw/" target="_blank" rel="noopener noreferrer">開啟 AR 體驗（手機專用）</a><a class="ar-url" href="https://50th.shane.com.tw/" target="_blank" rel="noopener noreferrer">50th.shane.com.tw</a></div>
- </div>
- <div class="ar-instructions"><h3>夏恩 50 週年小熊 AR 怎麼玩？</h3><ol class="ar-steps">
- <li><h4>掃描 QR Code</h4><p>用手機掃描上方 QR Code，按下「Let’s Go」夏恩 AR 小熊體驗並選擇「AR檢視」。</p></li>
- <li><h4>找一個平面放小熊</h4><p>畫面會先出現一隻半透明的熊。將手機鏡頭朝向桌面或地面，慢慢移動，等系統辨識到平面，小熊就會現身並持續揮手。</p></li>
- <li><h4>調整大小、位置和角度</h4><p>用雙指張開或捏合放大、縮小小熊。拖曳可以移動位置，轉動手指可以調整朝向。</p></li>
- <li><h4>拍照或錄影</h4><p>輕點拍攝鍵拍照，長按拍攝鍵錄影。試試看跟熊熊一起揮手，錄下牠跟孩子打招呼的畫面！</p></li>
- </ol></div>
 </section>
-<section class="activity photo" id="photo"><div class="activity-image photo-scene"><div class="print"><img src="assets/bears.webp" loading="lazy" alt="夏恩紀念照相圖框示意"><span>SHANE 50th · 2027</span></div><div class="print second-print"><img src="assets/candle.webp" loading="lazy" alt="50週年蠟燭紀念圖"><span>Happy 50th!</span></div></div><div class="activity-copy"><div class="eyebrow">CAPTURE YOUR SHANE MOMENTS</div><h2>夏恩生日照相館</h2><p>留下屬於你和夏恩熊的歡樂合照，把 50 週年的美好回憶帶回家。</p><a class="goldbtn" href="https://shane-bear-birthday-photo.shanetaiwan2017.chatgpt.site/" target="_blank" rel="noopener noreferrer">選擇拍照圖框</a></div></section>
-<section class="activity spelling" id="spelling"><div class="spelling-scene"><img src="assets/spelling-park.webp" loading="lazy" alt="SPELLING 大門、夏恩熊與旋轉木馬的慶典樂園示意"></div><div class="activity-copy"><h2>拼字馬拉松</h2><div class="eyebrow spelling-subtitle">SHANE FUNFEST · Spelling Marathon</div><p class="spelling-coming">Coming Soon</p><p>和夏恩熊一起，在歡樂的樂園中探索英文字母，迎接一場特別的拼字挑戰！</p><dl class="event-facts spelling-facts"><div><dt>活動地點</dt><dd>臺北市兒童新樂園</dd></div><div><dt>活動資訊</dt><dd>籌備中，日期、報名方式與活動規則將陸續公布。</dd></div></dl><a class="outline" href="#town">返回慶典小鎮</a></div></section>
-<section class="closing"><div class="official-logo-panel"><img src="assets/logo50.png" alt="SHANE ENGLISH SCHOOL 50th anniversary"></div><h2>Here's to the next chapter.</h2><p>夏恩英語 50 週年，與你一起迎向下一個夢想。</p><a class="outline light" href="#town">返回慶典小鎮</a></section>
+<section class="ed-chapter" id="step" aria-labelledby="step-title">
+ <div class="ed-chapter-heading"><p class="ed-en">Your First English Adventure</p><h2 id="step-title" class="ed-chapter-title">小一 STEP 1 留單抽獎活動</h2><p class="ed-subtitle">STEP 1 小一英語學院</p><i class="ed-gold-line"></i></div>
+ <figure class="ed-hero"><img src="assets/step-hero.webp" alt="夏恩英語小一STEP1：外師及學生從英倫故事書展開英語學習旅程" loading="lazy"></figure>
+ <div class="ed-article">
+<div class="ed-intro"><h2>從勇敢開口，踏出自信的第一步。</h2><p>從勇敢開口開始，讓孩子踏上充滿自信的英語學習旅程。</p></div>
+<div class="ed-plain-section ed-rules"><h3>Open Day · 100% 外師體驗</h3><p>週年限定抽獎與活動資訊將陸續更新。</p><p><button class="ed-button placeholder" data-name="STEP 1 預約表單">立即預約體驗</button></p></div>
+ <div class="ed-secondary-actions"><a href="#town">返回慶典小鎮</a></div></div>
+</section><section class="ed-chapter ed-scratch" id="ar" aria-labelledby="ar-title">
+ <div class="ed-chapter-heading"><p class="ed-en">Bring the Bears to Life</p><h2 id="ar-title" class="ed-chapter-title">夏恩熊 AR 體驗</h2><p class="ed-subtitle">讓夏恩熊來到你的世界，和孩子一起打招呼！</p><i class="ed-gold-line"></i></div>
+ <figure class="ed-hero"><img src="assets/ar-hero.webp" alt="夏恩AR小熊在手機鏡頭中的體驗情境示意" loading="lazy"></figure>
+ <div class="ed-article">
+<div class="ed-intro"><h2>讓熊熊陪伴你的每一個日常。</h2><p>用手機掃描 QR Code，或直接以手機開啟體驗網頁，讓夏恩熊在你的身邊現身。</p></div>
+<div class="ed-ar-access"><div><span class="ed-device-note">僅適用手機</span><h3>開啟夏恩小熊 AR</h3><p>請使用手機開啟體驗。</p><a class="ed-button" href="https://50th.shane.com.tw/" target="_blank" rel="noopener noreferrer">開啟 AR 體驗（手機專用）</a><p class="ed-fine"><a href="https://50th.shane.com.tw/" target="_blank" rel="noopener noreferrer">50th.shane.com.tw</a></p></div><a class="ed-qr" href="https://50th.shane.com.tw/" target="_blank" rel="noopener noreferrer"><img src="assets/ar-qr.webp" alt="夏恩50週年小熊AR體驗 QR Code" loading="lazy"><small>手機掃描 QR Code</small></a></div>
+<div class="ed-plain-section"><h3>夏恩 50 週年小熊 AR 怎麼玩？</h3><ol class="ed-instructions">
+<li><h4>掃描 QR Code</h4><p>用手機掃描上方 QR Code，按下「Let’s Go」夏恩 AR 小熊體驗並選擇「AR檢視」。</p></li>
+<li><h4>找一個平面放小熊</h4><p>畫面會先出現一隻半透明的熊。將手機鏡頭朝向桌面或地面，慢慢移動，等系統辨識到平面，小熊就會現身並持續揮手。</p></li>
+<li><h4>調整大小、位置和角度</h4><p>用雙指張開或捏合放大、縮小小熊。拖曳可以移動位置，轉動手指可以調整朝向。</p></li>
+<li><h4>拍照或錄影</h4><p>輕點拍攝鍵拍照，長按拍攝鍵錄影。試試看跟熊熊一起揮手，錄下牠跟孩子打招呼的畫面！</p></li>
+</ol></div>
+ <div class="ed-secondary-actions"><a href="#town">返回慶典小鎮</a></div></div>
+</section><section class="ed-chapter" id="photo" aria-labelledby="photo-title">
+ <div class="ed-chapter-heading"><p class="ed-en">Capture Your Shane Moments</p><h2 id="photo-title" class="ed-chapter-title">夏恩生日照相館</h2><p class="ed-subtitle">留下我們一起慶生的美好時光</p><i class="ed-gold-line"></i></div>
+ <figure class="ed-hero"><img src="assets/photo-hero.webp" alt="夏恩50週年生日拍照圖框：夏恩熊、金色50蠟燭與深藍金色紀念蛋糕" loading="lazy"></figure>
+ <div class="ed-article">
+<div class="ed-intro"><h2>把 50 週年的笑容，珍藏起來。</h2><p>留下屬於你和夏恩熊的歡樂合照，把 50 週年的美好回憶帶回家。</p></div>
+<div class="ed-plain-section ed-rules"><h3>50 週年紀念拍照圖框</h3><p>選擇喜歡的生日紀念圖框，開啟相機拍照，或選擇照片合成，和熊熊一起留下專屬回憶。</p><p><a class="ed-button" href="https://shane-bear-birthday-photo.shanetaiwan2017.chatgpt.site/" target="_blank" rel="noopener noreferrer">選擇拍照圖框</a></p></div>
+ <div class="ed-secondary-actions"><a href="#town">返回慶典小鎮</a></div></div>
+</section><section class="ed-chapter ed-scratch" id="spelling" aria-labelledby="spelling-title">
+ <div class="ed-chapter-heading"><p class="ed-en">SHANE FUNFEST · Spelling Marathon</p><h2 id="spelling-title" class="ed-chapter-title">拼字馬拉松</h2><p class="ed-subtitle">Coming Soon</p><i class="ed-gold-line"></i></div>
+ <figure class="ed-hero"><img src="assets/spelling-hero.webp" alt="SPELLING 大門、夏恩熊與旋轉木馬的慶典樂園示意" loading="lazy"></figure>
+ <div class="ed-article">
+<div class="ed-intro"><h2>讓英文字母成為一場歡樂冒險！</h2><p>和夏恩熊一起，在歡樂的樂園中探索英文字母，迎接一場特別的拼字挑戰！</p></div>
+<div class="ed-plain-section ed-rules"><h3>活動資訊</h3><dl><div><dt>活動地點</dt><dd>臺北市兒童新樂園</dd></div><div><dt>活動資訊</dt><dd>籌備中，日期、報名方式與活動規則將陸續公布。</dd></div></dl></div>
+ <div class="ed-secondary-actions"><a href="#town">返回慶典小鎮</a></div></div>
+</section><section class="closing"><div class="official-logo-panel"><img src="assets/logo50.png" alt="SHANE ENGLISH SCHOOL 50th anniversary"></div><h2>Here's to the next chapter.</h2><p>夏恩英語 50 週年，與你一起迎向下一個夢想。</p><a class="outline light" href="#town">返回慶典小鎮</a></section>
 </main>
 <footer><span>© 2027 SHANE ENGLISH SCHOOL</span><span>視覺 Demo · 圖文、動畫與活動連結待確認</span></footer>
 <dialog id="image-dialog" class="image-dialog"><button type="button" class="dialog-close" aria-label="關閉圖片">✕</button><img alt=""><p></p></dialog>

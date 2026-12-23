@@ -109,3 +109,17 @@ header{height:74px;position:sticky;top:0;z-index:20;background:#fffdf8f5;box-sha
 @media(max-width:420px){.charity-story-links{grid-template-columns:1fr}}
 
 .spelling-subtitle{margin:9px 0 0;letter-spacing:.09em}
+
+/* Candle opening: the flame is the brightest part of the original photograph.
+   The shade tracks the photograph rather than the screen, including mobile. */
+.stage-one{background:radial-gradient(ellipse at 35% 45%,#172438 0%,#080e18 78%);transition:opacity .9s,background-color 1s}
+.stage-one .candle-img{display:grid;place-items:center;container-type:size;background:#080a10;transition:background-color 1.2s}
+.stage-one .candle-picture{width:min(100cqw,70.60546875cqh);max-width:100%;aspect-ratio:1446/2048;position:relative;overflow:hidden}
+.stage-one .candle-picture img{display:block;width:100%;height:100%;object-fit:contain;filter:brightness(1);transition:filter 1.2s}
+.stage-one .candle-shade{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 24% 22% at 39.9% 43.1%,transparent 8%,rgba(22,10,2,.12) 25%,rgba(14,7,3,.58) 51%,rgba(7,8,12,.86) 81%,rgba(6,8,13,.93) 100%);opacity:1;transition:opacity 1.15s ease}
+.stage-one .candle-picture .glow{inset:0;background:radial-gradient(ellipse 20% 16% at 39.9% 43.1%,#fff9cf80,rgba(255,192,72,.12) 44%,transparent 100%);opacity:0;transition:opacity 1s;pointer-events:none}
+.stage-one.lit .candle-img{background:#e8bd52}
+.stage-one.lit .candle-picture img{filter:brightness(1.04)}
+.stage-one.lit .candle-shade{opacity:0}
+.stage-one.lit .candle-picture .glow{opacity:1;animation:glow 1s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){.stage-one .candle-img,.stage-one .candle-shade,.stage-one .candle-picture img,.stage-one .candle-picture .glow{transition:none}.stage-one.lit .candle-picture .glow{animation:none}}

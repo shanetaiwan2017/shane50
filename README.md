@@ -1,12 +1,13 @@
 # SHANE 50｜夏恩英語 50 週年慶典
 
 夏恩英語 50 週年一頁式活動網頁原始碼備份。
-版本：2026-12-23，更新拼字馬拉松樂園招牌與兩個故事節目連結（v8）。
+版本：2026-12-23，更新生日照相館圖框主視覺、片頭燭光明暗過場（v10）。
 
 ## 檔案結構
 
 - `index.html`：網頁文字、活動區塊、地圖導覽與超連結。
 - `style.css`：品牌色彩、版面、手機響應式樣式及動畫效果。
+- `editorial.css`：六個活動章節專刊式版面，獨立於片頭及地圖樣式。
 - `main.js`：開場動畫（點燃蠟燭、1977–2027 數字輪播、熊熊登場）、跳過／重播、圖片放大及未上線活動提醒。
 - `assets/`：地圖、週年 Logo、熊熊、蠟燭、公益海報與產品圖片、刮刮樂海報、小一主視覺、AR 熊及 QR Code。網站使用相對路徑。
 - `.nojekyll`：適用 GitHub Pages 靜態網站。
@@ -46,3 +47,16 @@ python -m http.server 8000
 Podcast 與 YouTube 已加入正式連結；STEP 1 預約按鈕仍為待確認連結的提示按鈕；取得正式網址後，將對應的 `button.placeholder` 改為 `a`，保留適當按鈕 class 並加入正確 href。公益捐款金額及受贈單位尚待確認。外部 Google Forms、AR、拍照圖框及分校查詢等服務本身不包含於此備份。
 
 若未來由 ChatGPT 或其他設計／開發人員繼續編輯，提供最新版 ZIP，或提供可存取的 GitHub Repository，即可延續目前檔案，不需從零開始。每次修改後建議 commit 或另存版本。
+
+## 更新活動橫幅
+
+六張活動橫幅採用 1600 × 約650 px 的 WebP 格式，逐張替換即可：
+
+- assets/charity-hero.webp
+- assets/scratch-hero.webp
+- assets/step-hero.webp
+- assets/ar-hero.webp
+- assets/photo-hero.webp
+- assets/spelling-hero.webp
+
+正式海報與活動示意橫幅分離。替換文案在 index.html 對應的 section 內修改；不需修改開場動畫或慶典地圖。
