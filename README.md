@@ -1,7 +1,7 @@
 # SHANE 50｜夏恩英語 50 週年慶典
 
 夏恩英語 50 週年一頁式活動網頁原始碼備份。
-版本：2026-12-23，更新生日照相館圖框主視覺、片頭燭光明暗過場（v10）。
+版本：2026-12-23，更新公益義賣正式辦法、公益捐款 NT$150、分校預購資訊，及刮刮樂海報直接顯示（v11）。
 
 ## 檔案結構
 
@@ -44,7 +44,7 @@ python -m http.server 8000
 | 拼字馬拉松 | `id="spelling"` | 臺北市兒童新樂園，日期與報名資訊待公布；地圖新增獨立樂園插圖 |
 | 開場動畫 | `id="intro"` / main.js | 文案、圖片及播放時間 |
 
-Podcast 與 YouTube 已加入正式連結；STEP 1 預約按鈕仍為待確認連結的提示按鈕；取得正式網址後，將對應的 `button.placeholder` 改為 `a`，保留適當按鈕 class 並加入正確 href。公益捐款金額及受贈單位尚待確認。外部 Google Forms、AR、拍照圖框及分校查詢等服務本身不包含於此備份。
+Podcast 與 YouTube 已加入正式連結；STEP 1 預約按鈕仍為待確認連結的提示按鈕；取得正式網址後，將對應的 `button.placeholder` 改為 `a`，保留適當按鈕 class 並加入正確 href。公益捐款金額為每隻 NT$150；預計捐助兒童及少年相關公益單位，確切受贈單位尚待公布。預購由分校協助登記。外部 Google Forms、AR、拍照圖框及分校查詢等服務本身不包含於此備份。
 
 若未來由 ChatGPT 或其他設計／開發人員繼續編輯，提供最新版 ZIP，或提供可存取的 GitHub Repository，即可延續目前檔案，不需從零開始。每次修改後建議 commit 或另存版本。
 
@@ -59,4 +59,4 @@ Podcast 與 YouTube 已加入正式連結；STEP 1 預約按鈕仍為待確認�
 - assets/photo-hero.webp
 - assets/spelling-hero.webp
 
-正式海報與活動示意橫幅分離。替換文案在 index.html 對應的 section 內修改；不需修改開場動畫或慶典地圖。
+正式海報與活動示意橫幅分離；刮刮樂正式海報 assets/scratch-poster.webp 直接顯示於活動說明旁。替換文案在 index.html 對應的 section 內修改；不需修改開場動畫或慶典地圖。

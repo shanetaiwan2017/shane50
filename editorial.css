@@ -8,3 +8,23 @@
 /* Preserve all edges and lettering of the anniversary photo frame. */
 #photo .ed-hero{aspect-ratio:1600/650}
 #photo .ed-hero img{object-fit:contain}
+
+/* V11: charity campaign copy and directly visible scratch poster. */
+#charity .ed-chapter-title{font-size:clamp(28px,3.5vw,50px)}
+#charity .ed-charity-intro p{max-width:800px;text-align:left;margin:16px auto 0}
+#charity .ed-donation{color:#9b521e;font-weight:750}
+#charity .ed-charity-product{gap:clamp(24px,4vw,52px);align-items:center}
+#charity .ed-preorder{margin-top:14px;border-top:1px solid var(--line);text-align:left}
+#charity .ed-preorder>div{display:grid;grid-template-columns:96px 1fr;gap:8px;border-bottom:1px solid var(--line);padding:12px 0;align-items:start}
+#charity .ed-preorder dt{font-weight:700;color:var(--navy)}
+#charity .ed-preorder dd{color:#4c555e;line-height:1.75}
+#charity .ed-preorder dd strong{color:var(--navy);font-size:24px}
+#charity .ed-charity-purchase .ed-charity-closing{margin-top:20px;color:var(--navy);line-height:1.9}
+#charity .ed-charity-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px 22px;margin-top:25px}
+#charity .ed-branch-form{color:#765b32;text-decoration:underline;text-underline-offset:4px}
+#scratch .ed-scratch-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(25px,4vw,56px);align-items:center;padding:8px 0 40px;border-bottom:1px solid var(--line)}
+#scratch .ed-scratch-poster{margin:0;max-width:100%;width:100%;box-shadow:0 9px 25px #45331d16}
+#scratch .ed-scratch-poster img{width:100%;height:auto;display:block}
+#scratch .ed-scratch-layout .ed-rules{padding:0;border:none}
+#scratch .ed-scratch-layout .ed-rules dl>div{grid-template-columns:90px minmax(0,1fr)}
+@media(max-width:700px){#charity .ed-charity-intro p{margin-top:13px}#charity .ed-preorder>div{grid-template-columns:90px 1fr}#charity .ed-charity-actions{align-items:flex-start}#scratch .ed-scratch-layout{grid-template-columns:1fr;padding-bottom:28px;gap:28px}#scratch .ed-scratch-poster{max-width:520px;margin:auto}#scratch .ed-scratch-layout .ed-rules{padding:0 3px}}
